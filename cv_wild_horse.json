@@ -1,8 +1,11 @@
 {
     "version": "1.0.0",
     "changelog": [
+        "VORP and RSG Core support (Config.Framework)",
         "Spawn locations moved server-side (cannot be dumped)",
         "Server-side horse cleanup, no duplicate spawns",
+        "Built-in tame detection, herds, weather and rumours",
         "Client 0.00ms resmon, bug fixes"
-    ]
+    ],
+    "url": "https://keymaster.fivem.net"
 }

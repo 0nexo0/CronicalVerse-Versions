@@ -19,7 +19,10 @@ This repo must stay **public**. It holds no script code: only version numbers, t
 | `cv_farming_system` | `cv_farming_system` | `cv_farming_system.json` |
 | `cv_horse_siren` | — | `cv_horse_siren.json` |
 | `cv_megaphone` | — | `cv_megaphone.json` |
+| `cv-wildhorse` | `cv_wild_horse` | `cv_wild_horse.json` |
 | `gsc_wild_horse` | — | `gsc_wild_horse.json` |
+
+`gsc_wild_horse.json` stays for servers still on the old `gsc_wild_horse` build (no `cv_version_id`, so it reads the folder name). Removing it would make their check fail.
 
 `gsc_kasippu_system.json` stays for servers still on 1.5.x (`gsc_version_id 'gsc_kasippu_system'`). On a kasippu release, update **both** `cv_kasippu_system.json` and `gsc_kasippu_system.json` so old servers also see the update.
 
